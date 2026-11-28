@@ -16,9 +16,9 @@ def a4(src, out, qr_card=None):
         cx0, cy0, cx1, cy1 = [round(v * s) - (x0 if i % 2 == 0 else 0) for i, v in enumerate(qr_card)]
         d = ImageDraw.Draw(big)
         d.rounded_rectangle((cx0, cy0, cx1, cy1), radius=round((cx1 - cx0) * .09), fill='white')
-        q = segno.make(MENU, error='h')
+        q = segno.make(MENU, error='m', boost_error=False)   # fewer, bigger modules: the card is small
         n = q.symbol_size(border=1)[0]
-        scale = (min(cx1 - cx0, cy1 - cy0) - 16) // n
+        scale = (min(cx1 - cx0, cy1 - cy0) - 10) // n
         tmp = out + '.qr.png'
         q.save(tmp, scale=scale, border=1, dark='#122565', light='#ffffff')
         qi = Image.open(tmp).convert('RGB')
