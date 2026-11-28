@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Mango Milkshake · Purrfect Hokkaido</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fredoka:wdth,wght@75..125,400..700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#122565;--ink:#1A2A44;--price:#EB4E06;--yellow:#FCF41C;--mango:#FFB627;--mango-deep:#FF8A1F;--cream:#FFF6E3}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:A4 portrait;margin:0}
+html,body{background:#ddd}
+body{font-family:Fredoka,system-ui,sans-serif;color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+/* One A4 sheet: 210 x 297 mm */
+.poster{position:relative;width:210mm;height:297mm;margin:0 auto;overflow:hidden;
+  background:radial-gradient(120% 70% at 50% 46%,#FFE27A 0%,#FFC23D 42%,#FF9F1C 100%)}
+.rays{position:absolute;left:50%;top:47%;width:260mm;height:260mm;transform:translate(-50%,-50%);opacity:.35}
+.top{position:relative;display:flex;align-items:center;justify-content:center;gap:4mm;padding-top:12mm}
+.top img{width:17mm;height:auto}
+.brand{font-family:Anton,Impact,sans-serif;font-size:11mm;letter-spacing:.4mm;color:var(--navy);text-transform:uppercase;line-height:1}
+h1{position:relative;text-align:center;font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.86;margin-top:5mm;color:#fff;
+  text-shadow:0 1.4mm 0 var(--navy),0 2.6mm 0 rgba(18,37,101,.25)}
+h1 .m{display:block;font-size:46mm;letter-spacing:1mm;-webkit-text-stroke:.9mm var(--navy);paint-order:stroke fill}
+h1 .s{display:block;font-size:21mm;letter-spacing:2.6mm;color:var(--navy);text-shadow:none;margin-top:2.5mm}
+.badge{position:absolute;top:22mm;right:7mm;width:33mm;height:33mm;transform:rotate(12deg)}
+.badge span{position:absolute;inset:0;display:grid;place-items:center;font-family:Anton,Impact,sans-serif;font-size:10.5mm;color:var(--navy);line-height:1}
+.art{position:absolute;left:50%;top:92mm;width:136mm;transform:translateX(-50%)}
+.price{position:absolute;left:12mm;top:146mm;width:48mm;height:48mm;border-radius:50%;background:var(--price);color:#fff;transform:rotate(-9deg);
+  display:grid;place-content:center;text-align:center;box-shadow:0 0 0 2.2mm #fff,0 2.5mm 0 2.2mm var(--navy)}
+.price small{display:block;font-weight:700;font-size:5.4mm;letter-spacing:.8mm;text-transform:uppercase}
+.price b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:18mm;line-height:1}
+.tag{position:absolute;left:0;right:0;top:240mm;text-align:center;font-weight:600;font-size:8.4mm;color:var(--navy);line-height:1.15}
+.tag em{font-style:normal;background:var(--yellow);padding:0 2.2mm;border-radius:2mm}
+.foot{position:absolute;left:0;right:0;bottom:0;height:40mm;background:var(--navy);color:#fff;display:flex;align-items:center;gap:7mm;padding:0 13mm}
+.foot img{width:30mm;height:30mm;border-radius:2mm;background:#fff;flex:none;image-rendering:pixelated}
+.foot p{font-size:7mm;font-weight:600;line-height:1.2}
+.foot p span{display:block;font-weight:400;font-size:5mm;color:#C9D2F0;margin-top:1.6mm}
+.foot .cards{margin-left:auto;text-align:right;font-size:5mm;font-weight:600;color:var(--yellow);line-height:1.25}
+@media print{html,body{background:none}.poster{margin:0}}
+</style>
+</head>
+<body>
+<main class="poster">
+  <svg class="rays" viewBox="-100 -100 200 200" aria-hidden="true">
+    <g fill="#FFF3B0" id="r"><path d="M0 0 L-6 -100 L6 -100Z"/></g>
+    <g fill="#FFF3B0">
+      <use href="#r" transform="rotate(20)"/><use href="#r" transform="rotate(40)"/><use href="#r" transform="rotate(60)"/>
+      <use href="#r" transform="rotate(80)"/><use href="#r" transform="rotate(100)"/><use href="#r" transform="rotate(120)"/>
+      <use href="#r" transform="rotate(140)"/><use href="#r" transform="rotate(160)"/><use href="#r" transform="rotate(180)"/>
+      <use href="#r" transform="rotate(200)"/><use href="#r" transform="rotate(220)"/><use href="#r" transform="rotate(240)"/>
+      <use href="#r" transform="rotate(260)"/><use href="#r" transform="rotate(280)"/><use href="#r" transform="rotate(300)"/>
+      <use href="#r" transform="rotate(320)"/><use href="#r" transform="rotate(340)"/>
+    </g>
+  </svg>
+
+  <div class="top"><img src="cat-mark.webp" alt=""><span class="brand">Purrfect Hokkaido</span></div>
+
+  <svg class="badge" viewBox="-50 -50 100 100" aria-hidden="true">
+    <path fill="#FCF41C" stroke="#122565" stroke-width="3" stroke-linejoin="round"
+      d="M0-48 9-34 25-41 26-24 42-21 34-7 46 5 31 12 35 28 18 27 12 43 0 32-12 43-18 27-35 28-31 12-46 5-34-7-42-21-26-24-25-41-9-34Z"/>
+  </svg>
+  <div class="badge"><span>NEW!</span></div>
+
+  <h1><span class="m">Mango</span><span class="s">Milkshake</span></h1>
+
+  <svg class="art" viewBox="0 0 400 420" aria-label="Mango milkshake with whipped cream, mango cubes and a striped straw">
+    <defs>
+      <linearGradient id="shake" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD54A"/><stop offset=".6" stop-color="#FFB627"/><stop offset="1" stop-color="#FF9A1F"/></linearGradient>
+      <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".18" stop-color="#fff" stop-opacity=".08"/><stop offset=".8" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".4"/></linearGradient>
+      <radialGradient id="fruit" cx=".35" cy=".35" r=".8"><stop offset="0" stop-color="#FFE066"/><stop offset=".45" stop-color="#FFA41B"/><stop offset=".85" stop-color="#F2542D"/><stop offset="1" stop-color="#D9412A"/></radialGradient>
+      <pattern id="stripes" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="22" height="22" fill="#fff"/><rect width="11" height="22" fill="#EB4E06"/></pattern>
+      <clipPath id="cup"><path d="M118 158 H282 L262 398 Q261 408 250 408 H150 Q139 408 138 398 Z"/></clipPath>
+    </defs>
+
+    <!-- shadow -->
+    <ellipse cx="200" cy="410" rx="120" ry="12" fill="#122565" opacity=".18"/>
+
+    <!-- straw -->
+    <g transform="rotate(16 230 150)"><rect x="222" y="22" width="20" height="172" rx="5" fill="url(#stripes)" stroke="#122565" stroke-width="4"/></g>
+
+    <!-- shake in glass -->
+    <g clip-path="url(#cup)">
+      <rect x="100" y="150" width="200" height="270" fill="url(#shake)"/>
+      <path d="M100 190 Q150 205 200 192 T300 196 V230 Q250 222 200 232 T100 226Z" fill="#FFE27A" opacity=".55"/>
+      <rect x="100" y="150" width="200" height="270" fill="url(#glass)"/>
+      <!-- sauce drips inside glass -->
+      <path d="M150 158 v38 a7 7 0 0 0 14 0 v-38z M205 158 v62 a7 7 0 0 0 14 0 v-62z M248 158 v30 a6 6 0 0 0 12 0 v-30z" fill="#FF8A1F"/>
+    </g>
+    <path d="M118 158 H282 L262 398 Q261 408 250 408 H150 Q139 408 138 398 Z" fill="none" stroke="#122565" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M136 176 L150 384" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+    <!-- rim -->
+    <rect x="108" y="150" width="184" height="16" rx="8" fill="#FFF6E3" stroke="#122565" stroke-width="5"/>
+
+    <!-- whipped cream -->
+    <g stroke="#122565" stroke-width="5" stroke-linejoin="round">
+      <path fill="#FFFDF7" d="M112 152 Q100 126 128 118 Q126 92 160 92 Q170 66 200 70 Q232 64 240 92 Q276 92 272 120 Q302 128 288 152 Z"/>
+    </g>
+    <path d="M140 132 Q170 120 196 130 M206 104 Q226 98 244 110" stroke="#E9DCC3" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <!-- mango sauce on cream -->
+    <path d="M132 120 Q160 104 196 112 Q232 102 266 120 Q258 128 250 124 Q246 140 238 126 Q214 118 196 124 Q176 120 166 128 Q160 142 152 128 Q140 126 132 120Z" fill="#FF9A1F" stroke="#122565" stroke-width="3.5" stroke-linejoin="round"/>
+    <!-- mango cubes -->
+    <g stroke="#122565" stroke-width="4" stroke-linejoin="round">
+      <rect x="166" y="62" width="30" height="30" rx="6" fill="#FFC23D" transform="rotate(-14 181 77)"/>
+      <rect x="203" y="54" width="32" height="32" rx="6" fill="#FFB000" transform="rotate(10 219 70)"/>
+      <rect x="236" y="82" width="26" height="26" rx="5" fill="#FFC23D" transform="rotate(22 249 95)"/>
+      <rect x="140" y="88" width="26" height="26" rx="5" fill="#FFB000" transform="rotate(-24 153 101)"/>
+    </g>
+    <g fill="#fff" opacity=".7"><circle cx="176" cy="70" r="4"/><circle cx="212" cy="62" r="4"/><circle cx="244" cy="90" r="3"/><circle cx="148" cy="96" r="3"/></g>
+
+    <!-- whole mango -->
+    <g transform="translate(322 350) rotate(-24)">
+      <path d="M-46 4 C-48 -40 -8 -62 22 -50 C52 -38 58 0 40 30 C22 56 -42 50 -46 4Z" fill="url(#fruit)" stroke="#122565" stroke-width="5"/>
+      <path d="M-24 -18 Q-10 -34 10 -36" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".6"/>
+      <path d="M18 -52 q2 -10 8 -16" stroke="#6B4423" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <path d="M24 -64 C40 -86 74 -80 78 -64 C56 -56 38 -56 24 -64Z" fill="#3E9B4F" stroke="#122565" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+    <!-- mango hedgehog half -->
+    <g transform="translate(84 384) rotate(8)">
+      <path d="M-44 10 C-44 -30 44 -30 44 10 C44 34 -44 34 -44 10Z" fill="#FFB627" stroke="#122565" stroke-width="5"/>
+      <g fill="#FFD54A" stroke="#E08A12" stroke-width="2">
+        <rect x="-34" y="-12" width="14" height="14" rx="3"/><rect x="-16" y="-17" width="14" height="14" rx="3"/><rect x="2" y="-17" width="14" height="14" rx="3"/><rect x="20" y="-12" width="14" height="14" rx="3"/>
+        <rect x="-30" y="5" width="14" height="14" rx="3"/><rect x="-12" y="2" width="14" height="14" rx="3"/><rect x="6" y="2" width="14" height="14" rx="3"/><rect x="24" y="5" width="12" height="13" rx="3"/>
+      </g>
+      <path d="M-44 10 C-44 34 44 34 44 10 C40 22 -40 22 -44 10Z" fill="#7CB342" stroke="#122565" stroke-width="4"/>
+    </g>
+  </svg>
+
+  <div class="price"><small>Only</small><b>₱120</b></div>
+
+  <p class="tag">Sweet mango, blended <em>thick &amp; creamy</em></p>
+
+  <footer class="foot">
+    <img src="menu-qr.svg" alt="QR code: Purrfect Hokkaido menu">
+    <p>Order at the counter<span>or scan for the full menu</span></p>
+    <p class="cards">We accept all<br>types of credit cards</p>
+  </footer>
+</main>
+</body>
+</html>
