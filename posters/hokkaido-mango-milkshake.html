@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hokkaido Mango Milkshake · Purrfect Hokkaido</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Fredoka:wdth,wght@75..125,400..700&display=swap" rel="stylesheet">
+<style>
+/* Brand: navy #122565, orange #EB4E06, yellow #FCF41C; Anton headlines, Fredoka text.
+   --deep matches the photo's backdrop so the photo blends into the page. */
+:root{--navy:#122565;--deep:#021666;--price:#EB4E06;--yellow:#FCF41C;--mango:#FFB627}
+*{box-sizing:border-box;margin:0;padding:0}
+@page{size:A4 portrait;margin:0}
+html,body{background:#ddd}
+body{font-family:Fredoka,system-ui,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+/* One A4 sheet: 210 x 297 mm. Photo is 941 x 1672 px; table edge at 1300 px. */
+.poster{position:relative;width:210mm;height:297mm;margin:0 auto;overflow:hidden;background:var(--deep);color:#fff}
+.table{position:absolute;left:0;right:0;top:246.2mm;bottom:0;background:url(hokkaido-mango-table.jpg) center top/100% 100% no-repeat}
+.photo{position:absolute;left:39mm;top:64mm;width:132mm;height:auto;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 11%,#000 89%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 11%,#000 89%,transparent 100%)}
+.glow{position:absolute;left:50%;top:150mm;width:190mm;height:190mm;transform:translate(-50%,-50%);border-radius:50%;
+  background:radial-gradient(closest-side,rgba(255,182,39,.28),rgba(255,182,39,0))}
+.top{position:relative;display:flex;align-items:center;justify-content:center;gap:3.5mm;padding-top:10mm}
+.top img{width:14mm;height:14mm;padding:1.4mm;border-radius:50%;background:#fff;object-fit:contain}
+.brand{font-family:Anton,Impact,sans-serif;font-size:8.5mm;letter-spacing:.6mm;text-transform:uppercase;line-height:1}
+h1{position:relative;text-align:center;font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:.9;margin-top:4mm}
+h1 .a{display:block;font-size:27mm;letter-spacing:.6mm;color:var(--mango);text-shadow:0 1.2mm 0 var(--price)}
+h1 .b{display:block;font-size:30mm;letter-spacing:2.4mm;color:#fff;margin-top:1.2mm}
+.price{position:absolute;left:8mm;top:122mm;width:48mm;height:48mm;border-radius:50%;background:var(--price);transform:rotate(-9deg);
+  display:grid;place-content:center;text-align:center;box-shadow:0 0 0 2mm #fff,0 2.4mm 0 2mm var(--yellow)}
+.price small{display:block;font-weight:700;font-size:5mm;letter-spacing:.8mm;text-transform:uppercase}
+.price b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:17mm;line-height:1}
+.price i{display:block;font-style:normal;font-weight:600;font-size:3.6mm;letter-spacing:.3mm;margin-top:.6mm}
+.new{position:absolute;right:7mm;top:94mm;width:32mm;height:32mm;transform:rotate(12deg)}
+.new span{position:absolute;inset:0;display:grid;place-items:center;font-family:Anton,Impact,sans-serif;font-size:10mm;color:var(--navy);line-height:1}
+.scan{position:absolute;right:8mm;top:148mm;width:42mm;padding:3mm 3mm 2.4mm;border-radius:4mm;background:#fff;color:var(--navy);text-align:center;
+  box-shadow:0 2.4mm 0 var(--yellow)}
+.scan img{display:block;width:36mm;height:36mm;image-rendering:pixelated}
+.scan p{font-weight:700;font-size:4.4mm;line-height:1.1;margin-top:1.6mm}
+.foot{position:absolute;left:0;right:0;bottom:0;height:22mm;background:var(--navy);border-top:1.2mm solid var(--yellow);
+  display:flex;align-items:center;justify-content:space-between;padding:0 12mm}
+.foot p{font-weight:600;font-size:6.6mm}
+.foot .cards{font-size:5mm;color:var(--yellow);text-align:right;line-height:1.2}
+@media print{html,body{background:none}.poster{margin:0}}
+</style>
+</head>
+<body>
+<main class="poster">
+  <div class="table"></div>
+  <div class="glow"></div>
+  <img class="photo" src="hokkaido-mango-photo.jpg" alt="Hokkaido Mango Milkshake topped with soft serve, caramel drizzle and fresh mango">
+
+  <div class="top"><img src="cat-mark.webp" alt=""><span class="brand">Purrfect Hokkaido</span></div>
+  <h1><span class="a">Hokkaido Mango</span><span class="b">Milkshake</span></h1>
+
+  <svg class="new" viewBox="-50 -50 100 100" aria-hidden="true">
+    <path fill="#FCF41C" stroke="#122565" stroke-width="3" stroke-linejoin="round"
+      d="M0-48 9-34 25-41 26-24 42-21 34-7 46 5 31 12 35 28 18 27 12 43 0 32-12 43-18 27-35 28-31 12-46 5-34-7-42-21-26-24-25-41-9-34Z"/>
+  </svg>
+  <div class="new"><span>NEW!</span></div>
+
+  <div class="price"><small>Only</small><b>₱120</b><i>PHP</i></div>
+
+  <div class="scan"><img src="menu-qr.svg" alt="QR code: Purrfect Hokkaido menu"><p>Scan for<br>the full menu</p></div>
+
+  <footer class="foot">
+    <p>Order at the counter</p>
+    <p class="cards">We accept all<br>types of credit cards</p>
+  </footer>
+</main>
+</body>
+</html>
